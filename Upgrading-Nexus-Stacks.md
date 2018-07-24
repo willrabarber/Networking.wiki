@@ -28,9 +28,9 @@ Graceful Consistency Check        : Enabled
 Auto-recovery status              : Enabled (timeout = 240 seconds)
 
 vPC Peer-link status
----------------------------------------------------------------------
+
 id   Port   Status Active vlans
---   ----   ------ --------------------------------------------------
+
 1    Po123  up     1,101-107,111,113,115,320,700-708,711,713,1000-100
                    1,1003-1007,3904
 
