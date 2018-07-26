@@ -4,13 +4,13 @@ Download and install TFTP server to run on your PC, TFTPD64 is a lightweight bit
 
 Then copy files to the switch.
 
->  copy tftp://10.1.35.147/n6000-uk9-kickstart.7.3.3.N1.1.bin bootflash: <vrf management> > 
+>  copy tftp://10.1.35.147/n6000-uk9-kickstart.7.3.3.N1.1.bin bootflash: <vrf management> 
 
->  copy tftp://10.1.35.147/n6000-uk9.7.3.3.N1.1.bin bootflash: <vrf management> <
+>  copy tftp://10.1.35.147/n6000-uk9.7.3.3.N1.1.bin bootflash: <vrf management> 
 
 Then check the VPC status of the switches, assuming that they are running in VPC configuration.  Install the update on the Master initially, then the secondary once the master is back up.
 
->  server-sw-s140-b02-01# sh vpc brief <
+>  server-sw-s140-b02-01# sh vpc brief 
 
 | Legend: |(*) - local vPC is down, forwarding via vPC peer-link |
 | ------- | ------------ |
@@ -36,6 +36,6 @@ Then check the VPC status of the switches, assuming that they are running in VPC
 
 Check VPC status is fully up before running the upgrade on the secondary switch.
 
-install all kickstart bootflash:n6000-uk9-kickstart.7.3.3.N1.1.bin system bootflash:n6000-uk9.7.3.3.N1.1.bin
+> install all kickstart bootflash:n6000-uk9-kickstart.7.3.3.N1.1.bin system bootflash:n6000-uk9.7.3.3.N1.1.bin
 
 
