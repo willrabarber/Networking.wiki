@@ -11,6 +11,7 @@ Then copy files to the switch.
 Then check the VPC status of the switches, assuming that they are running in VPC configuration.  Install the update on the Master initially, then the secondary once the master is back up.
 
 server-sw-s140-b02-01# sh vpc brief
+
 Legend:
                 (*) - local vPC is down, forwarding via vPC peer-link
 
