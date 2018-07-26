@@ -13,6 +13,7 @@ Then check the VPC status of the switches, assuming that they are running in VPC
 server-sw-s140-b02-01# sh vpc brief
 
 | Legend: |(*) - local vPC is down, forwarding via vPC peer-link |
+| ------- | ------------ |
 | vPC domain id | : 1 |
 | Peer status | : peer adjacency formed ok |
 | vPC keep-alive status | : peer is alive |
@@ -28,6 +29,7 @@ server-sw-s140-b02-01# sh vpc brief
 
 
 | vPC Peer-link status | | |
+| ------- | ------- | ------| ------- |
 | id | Port | Status | Active vlans |
 | 1  | Po123 | up |    1,101-107,111,113,115,320,700-708,711,713,1000-100
                    1,1003-1007,3904 |
