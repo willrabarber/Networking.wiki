@@ -16,17 +16,28 @@ Legend:
                 (*) - local vPC is down, forwarding via vPC peer-link
 
 vPC domain id                     : 1
+
 Peer status                       : peer adjacency formed ok
+
 vPC keep-alive status             : peer is alive
+
 Configuration consistency status  : success
+
 Per-vlan consistency status       : success
+
 Type-2 consistency status         : success
 vPC role                          : primary
+
 Number of vPCs configured         : 1
+
 Peer Gateway                      : Disabled
+
 Dual-active excluded VLANs        : -
+
 Graceful Consistency Check        : Enabled
+
 Auto-recovery status              : Enabled (timeout = 240 seconds)
+
 
 vPC Peer-link status
 
