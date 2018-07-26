@@ -26,6 +26,7 @@ Configuration consistency status  : success
 Per-vlan consistency status       : success
 
 Type-2 consistency status         : success
+
 vPC role                          : primary
 
 Number of vPCs configured         : 1
