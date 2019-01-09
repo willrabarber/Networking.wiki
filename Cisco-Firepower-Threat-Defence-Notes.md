@@ -23,7 +23,11 @@
 ## Advanced Troubleshooting in FMC
 
 There are several useful features available in FMC for troubleshooting on a FTD device. They are all accessed through Devices
+
 Go to Devices > Device Management > Select FTD Troubleshoot for FTD > Select Advanced Troubleshooting
+
 Threat Defence CLI - Can be used to run CLI commands from FMC, limited to 'ping', 'show' and 'traceroute'. Only the FTD shell commands are available.
+
 Packet Tracer - simulates packet processing, available in CLI too but the GUI allows you to use the tree view
+
 Capture w/Trace - Used to capture packets. Captured packets can been reviewed in the FMC or downloaded for use in other applications such as WireShark
