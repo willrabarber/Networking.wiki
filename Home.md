@@ -1,1 +1,1 @@
-Welcome to the Nexus wiki!
+Welcome to the wiki!
