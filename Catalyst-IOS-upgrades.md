@@ -13,3 +13,9 @@
    > software install file flash:cat3k_caa-universalk9.16.03.07.SPA.bin >
 
 5. Reload stack.
+
+
+Rename packages.conf.00 to packages.conf to roll back.
+
+request platform software package install switch all file flash:{{ catos_image_file }} force auto-copy
+request platform software package clean switch all
