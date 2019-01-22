@@ -1,5 +1,5 @@
 To allow non-Cisco optics in Cisco switches:
 
-no errdisable detect cause gbic-invalid 
+`` no errdisable detect cause gbic-invalid ``
 
-service unsupported-transceiver 
+`` service unsupported-transceiver ``
