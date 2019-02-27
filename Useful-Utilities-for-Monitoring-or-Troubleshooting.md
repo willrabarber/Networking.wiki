@@ -1,0 +1,1 @@
+pinginfoview - pings list of hosts at prescribed intervals.
