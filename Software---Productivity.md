@@ -8,3 +8,9 @@ Notepad++
 
 tftpd64 - FTP service on PC
 
+Network monitoring solutions - https://www.opennms.org/en/opennms
+
+Network Discovery - http://netdisco.org/
+
+
+
