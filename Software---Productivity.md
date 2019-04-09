@@ -12,5 +12,10 @@ Network monitoring solutions - https://www.opennms.org/en/opennms
 
 Network Discovery - http://netdisco.org/
 
+Angry IP Scanner
+
+mRemoteNG - For ssh and rdp in one
+
+mtputty - multitab putty
 
 
