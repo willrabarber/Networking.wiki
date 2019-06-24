@@ -66,9 +66,37 @@ set policy-options policy-statement bgp-import then accept
 set protocols bgp group external-peer import bgp-import
 ```
 
-### Exportinh
 
 ## Out Delay Timer
+
+### Check status
+
+`show bgp group detail` - This will show the delay timeout of the neighbors
+
+### Configuring
+
+`set protocols bgp group internal-peer out-delay 10` - Sets delay before advertising out routes, default timer is set to 0
+
+### Allowing
+
+`et policy-options policy-statement bgp-export term 2 then accept` - Sets receiving to be allowed
+
+## Peer Default Route
+
+Check if it is configured
+
+`show route protocol bgp 0.0.0.0`
+
+### Configuring
+
+```
+set policy-options policy-statement export-default from route-filter 0.0.0.0/0 exact
+set policy-options policy-statement export-default then accept
+
+set routing-options generate route 0.0.0.0/0 policy export-default
+
+set protocols bgp group external-peer neighbor 12.12.12.1 export export-default
+```
 
 ## Neighbor Deactivate
 
