@@ -4,7 +4,7 @@ show route protocol bgp - Shows route prefixes received
 
 show route - shows routes known
 
-## Policy Otions
+## BGP Prefixes
 
 ### Export the loopback address or other specified address
 
