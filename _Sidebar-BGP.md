@@ -4,3 +4,5 @@
 [iBGP Peering](https://github.com/willrabarber/Networking/wiki/iBGP-Peering)
 
 [BGP Route Reflection](https://github.com/willrabarber/Networking/wiki/BGP-Route-Reflection)
+
+[BGP Route Redirection](https://github.com/willrabarber/Networking/wiki/BGP-Route-Redirection)
