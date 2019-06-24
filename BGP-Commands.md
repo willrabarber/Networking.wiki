@@ -17,6 +17,8 @@ commit and-quit
 
 ### Specific Peering
 
+To clear a specific peering, use the following command.  The IP address is that of the peer.
+
 ```
 clear bgp neighbor 12.12.12.2
 ```
