@@ -1,6 +1,7 @@
 ## Set Router ID
 
-```configure 
+```
+configure 
 set routing-options
 router-id 22.22.22.22
 commit and-quit
@@ -11,7 +12,10 @@ commit and-quit
 ```show route protocol bgp``` - Shows route prefixes received
 
 ```show route``` - shows routes known
+
 ```show bgp summary``` - Shows BGP Peers
+
+```show route receive-protocol bgp 6.6.6.6``` - shows reoutes learnt from peer specified
 
 ## Resetting connections
 
