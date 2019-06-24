@@ -1,6 +1,6 @@
 ## Set Router ID
 
-`configure <br>set routing-options<br>router-id 22.22.22.22,br>commit and-quit`
+`configure <br />set routing-options<br />router-id 22.22.22.22<br />commit and-quit`
 
 ##  Show Commands
 
