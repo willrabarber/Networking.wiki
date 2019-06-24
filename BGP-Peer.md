@@ -43,6 +43,31 @@ This allows for BGP routing tables to be refreshed without the clearing of the s
 
 ## Send Community
 
+Can be used for route filtering, distribution and policies.
+
+Check to see if there are any communities
+
+`show route protocol bgp 1.1.1.1 detail`
+
+### Configure a community
+
+```
+configure
+set policy-options community external members 1:200
+```
+
+### Importing
+
+```
+set policy-options policy-statement bgp-import from protocol bgp neighbor 12.12.12.1
+set policy-options policy-statement bgp-import then community add external
+set policy-options policy-statement bgp-import then accept
+
+set protocols bgp group external-peer import bgp-import
+```
+
+### Exportinh
+
 ## Out Delay Timer
 
 ## Neighbor Deactivate
