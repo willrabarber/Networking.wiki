@@ -8,9 +8,10 @@ commit and-quit
 
 ##  Show Commands
 
-show route protocol bgp - Shows route prefixes received
+```show route protocol bgp``` - Shows route prefixes received
 
-show route - shows routes known
+```show route``` - shows routes known
+```show bgp summary``` - Shows BGP Peers
 
 ## BGP Prefixes
 
