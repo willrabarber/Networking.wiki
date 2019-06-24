@@ -1,5 +1,7 @@
 # BGP Route Reflector
 
+Reduces the complexity of having a full mesh for iBGP, only route reflector needs to know about all peers (they just need to know of the route reflector).
+
 ## Configuring Reflector
 
 Configuration on routers.
