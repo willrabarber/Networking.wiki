@@ -13,6 +13,24 @@ commit and-quit
 ```show route``` - shows routes known
 ```show bgp summary``` - Shows BGP Peers
 
+## Resetting connections
+
+### Specific Peering
+
+```
+clear bgp neighbor 12.12.12.2
+```
+
+### Clear ALL Perrings
+
+To reset BGP connections (BEWARE !!!  DANGEROUS !!!)
+
+```
+clear bgp neighbor
+```
+
+
+
 ## BGP Prefixes
 
 ### Export the loopback address or other specified address
@@ -22,7 +40,7 @@ commit and-quit
 
 ```set protocols bgp group external-peer export bgp-export```
 
-### Export all roues in routing table
+### Export all routes in routing table
 
 set policy-options policy-statement bgp-export term 1 then accept
 
