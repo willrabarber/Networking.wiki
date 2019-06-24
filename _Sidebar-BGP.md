@@ -8,3 +8,5 @@
 [BGP Route Redirection](https://github.com/willrabarber/Networking/wiki/BGP-Route-Redirection)
 
 [BGP Peer Customization](https://github.com/willrabarber/Networking/wiki/BGP-Peer)
+
+[BGP Monitoring & Maintaining](https://github.com/willrabarber/Networking/wiki/BGP-Monitoring-and-Maintaining)
