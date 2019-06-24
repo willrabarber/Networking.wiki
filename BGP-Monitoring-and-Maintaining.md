@@ -22,3 +22,18 @@ set protocols bgp traceoptions file bgp-debug.txt
 ```
 
 `monitor file bgp-debug.txt` allows you to see changes in the file, which in this case are state changes in BGP.
+
+## Redistributing Static Routes
+
+### Configuring Route
+
+`set routing-options static route 44.44.44.0/24 next-hop 24.24.24.4` - Sets route for 44.44.44.0/24 to go to 24.24.24.4
+
+### Redistribution Policy
+
+This creates a policy statement to redistribute a static route, then accept the route to be redistributed
+
+```
+set policy-options policy-statement redistribute-static term static from protocol static
+set policy-options policy-statement redistribute-static term static then accept
+```
