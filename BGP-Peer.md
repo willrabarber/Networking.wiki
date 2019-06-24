@@ -87,14 +87,28 @@ Check if it is configured
 
 `show route protocol bgp 0.0.0.0`
 
-### Configuring
+### Configuring Export
+
+This sets a policy statement called `export-default` to export a defualt route
 
 ```
 set policy-options policy-statement export-default from route-filter 0.0.0.0/0 exact
 set policy-options policy-statement export-default then accept
+```
 
+### Assigning default route to policy
+
+This is needed to assign a default route to the policy
+
+```
 set routing-options generate route 0.0.0.0/0 policy export-default
+```
 
+### Assigning export to neighbor
+
+This assigns the specified peer to receive the route
+
+```
 set protocols bgp group external-peer neighbor 12.12.12.1 export export-default
 ```
 
