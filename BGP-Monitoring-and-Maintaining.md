@@ -47,3 +47,23 @@ set policy-options policy-statement redistribute-static term static then accept
 To redistribute the route to external peers, export the policy statement defined above
 
 `set protocols bgp group external-peer export redistribute-static`
+
+## Conditional Aggregate Route
+
+Confirm current routes `show route protocol bgp`
+
+### Source
+
+```
+set routing-options static route 4.4.4.0/24 next-hop 34.34.34.3
+
+set policy-options policy-statement bgp-export term 1 then accept
+set protocols bgp group internal-peer export bgp-export 
+```
+
+### Receiver
+
+```
+set policy-options policy-statement bgp-export term 1 from route-filter 4.4.4.0/24 orlonger
+set policy-options policy-statement bgp-export term 1 then accept
+```
