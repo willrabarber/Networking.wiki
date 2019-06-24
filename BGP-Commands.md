@@ -17,10 +17,10 @@ commit and-quit
 
 ### Export the loopback address or other specified address
 
-set policy-options policy-statement bgp-export term 1 from route-filter x.x.x.x/32 exact
-set policy-options policy-statement bgp-export term 1 then accept
+```set policy-options policy-statement bgp-export term 1 from route-filter x.x.x.x/32 exact```
+```set policy-options policy-statement bgp-export term 1 then accept```
 
-set protocols bgp group external-peer export bgp-export
+```set protocols bgp group external-peer export bgp-export```
 
 ### Export all roues in routing table
 
