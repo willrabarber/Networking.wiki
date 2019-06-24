@@ -32,7 +32,7 @@ set protocols bgp group internal-peer neighbor 5.5.5.5
 set protocols bgp group internal-peer neighbor 6.6.6.6
 ```
 
-The router than needs to be set up as the reflector using the > cluster> command.
+The router than needs to be set up as the reflector using the `` cluster `` command.
 
 ```
 set protocols bgp group internal-peer cluster 4.4.4.4
