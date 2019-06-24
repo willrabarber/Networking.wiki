@@ -17,6 +17,8 @@ commit and-quit
 
 ```show route receive-protocol bgp 6.6.6.6``` - shows reoutes learnt from peer specified
 
+`show route receive-protocol bgp 6.6.6.6` - Show routes received through BGP from specified peer
+
 ## Resetting connections
 
 ### Specific Peering
