@@ -2,6 +2,8 @@
 
 ## Peer Description
 
+Peer descriptions can make it easier to identify the peer quickly to reduce troubleshooting time.
+
 ### External Peer
 
 This allows for a description of the external BGP peer to be configured.
