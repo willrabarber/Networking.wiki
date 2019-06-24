@@ -120,8 +120,18 @@ Can be used to take a peering offline, allowing for maintenance etc.
 
 This will deactivate the external peer.
 
-`deactivate protocols bgp group external-peer neighbor _12.12.12.1_`
+`deactivate protocols bgp group external-peer neighbor 12.12.12.1`
 
+This does not remove any configuration, so allows for it to be readded swiftly.
 
+Can be monitored using `show bgp summary`.
 
 ## Neighbor Activate
+
+Activates a deactivated neighbour configuration.
+
+### Activate
+
+This will reverse the deactivation
+
+`activate protocols bgp group external-peer neighbor 12.12.12.1`
