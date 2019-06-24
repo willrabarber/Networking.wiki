@@ -37,7 +37,7 @@ Check that static routes exist
 
 ### Redistribution Policy
 
-This creates a policy statement to redistribute a static route, then accept the route to be redistributed
+This creates a policy statement to redistribute a static route from the static routing table, then accept the route to be redistributed
 
 ```
 set policy-options policy-statement redistribute-static term static from protocol static
