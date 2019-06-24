@@ -1,0 +1,15 @@
+# BGP Route Reflector
+
+## Configuring Reflector
+
+Configuration on routers.
+
+```configure
+set protocols bgp group internal-peer type internal
+set protocols bgp group internal-peer local-address 2.2.2.2
+set protocols bgp group internal-peer peer-as 1
+set protocols bgp group internal-peer neighbor 4.4.4.4
+commit and-quit
+```
+
+Seetting the internal Cluster point
