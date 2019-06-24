@@ -12,10 +12,12 @@ set protocols bgp group internal-peer neighbor 4.4.4.4
 commit and-quit
 ```
 
-Seetting the internal Cluster point
+Setting the internal Cluster point
 
-```set protocols bgp group
-internal-peer cluster 4.4.4.4
+```set protocols bgp group internal-peer cluster 4.4.4.4
 commit and-quit
-show bgp neighbor
+```
+Check whether it is working
+
+```show bgp neighbor
 ```
