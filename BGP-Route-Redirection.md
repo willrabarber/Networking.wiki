@@ -2,6 +2,8 @@
 
 This can only be configured on multi-hop BGP Peers.
 
+Do not use for a route reflector if using route-reflector clients.
+
 ## Configure Export
 
 Configure a policy to export BGP Routes
