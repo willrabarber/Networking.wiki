@@ -17,7 +17,9 @@ commit and-quit
 
 ### Specific Peering
 
-To clear a specific peering, use the following command.  The IP address is that of the peer.
+To clear a specific peering, use the following command.  The IP address is that of the peer.  This resets the connection to Idle state.
+
+With peers already within a neighbor relationship this will cause the peering to drop and then reform.
 
 ```
 clear bgp neighbor 12.12.12.2
