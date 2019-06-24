@@ -27,7 +27,9 @@ set protocols bgp traceoptions file bgp-debug.txt
 
 ### Configuring Route
 
-`set routing-options static route 44.44.44.0/24 next-hop 24.24.24.4` - Sets route for 44.44.44.0/24 to go to 24.24.24.4
+Set a route for 44.44.44.0/24 to go to 24.24.24.4
+
+`set routing-options static route 44.44.44.0/24 next-hop 24.24.24.4` 
 
 ### Redistribution Policy
 
@@ -37,3 +39,7 @@ This creates a policy statement to redistribute a static route, then accept the 
 set policy-options policy-statement redistribute-static term static from protocol static
 set policy-options policy-statement redistribute-static term static then accept
 ```
+
+To redistribute the route to external peers, export the policy statement defined above
+
+`set protocols bgp group external-peer export redistribute-static`
