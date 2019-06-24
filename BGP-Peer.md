@@ -114,4 +114,14 @@ set protocols bgp group external-peer neighbor 12.12.12.1 export export-default
 
 ## Neighbor Deactivate
 
+Can be used to take a peering offline, allowing for maintenance etc.
+
+### Deactivate
+
+This will deactivate the external peer.
+
+`deactivate protocols bgp group external-peer neighbor _12.12.12.1_`
+
+
+
 ## Neighbor Activate
