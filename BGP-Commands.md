@@ -25,7 +25,7 @@ With peers already within a neighbor relationship this will cause the peering to
 clear bgp neighbor 12.12.12.2
 ```
 
-### Clear ALL Perrings
+### Clear ALL Peerings
 
 To reset BGP connections (BEWARE !!!  DANGEROUS !!!)
 
@@ -33,6 +33,9 @@ To reset BGP connections (BEWARE !!!  DANGEROUS !!!)
 clear bgp neighbor
 ```
 
+### Soft reset
+
+Using the key word `soft` reset the import and export settings, without resetting the status to idle.
 
 
 ## BGP Prefixes
