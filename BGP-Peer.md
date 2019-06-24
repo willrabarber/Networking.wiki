@@ -18,6 +18,29 @@ This allows a description of the internal BGP peer to be configured.
 
 ## Soft Reconfiguration
 
+This allows for BGP routing tables to be refreshed without the clearing of the session, this is important as it reduces the impact on the network.  Hard resets clears the cache.
+
+### Types
+`all` - Soft resets all peers
+
+`as number` - Soft resets all peers int he specified AS
+
+`instance _instance name_` - Resets all peers in the instance specified
+
+`logical system _logical system name_` 
+
+`malformed route` - removes all malformed routes
+
+`malformed route _neighbor_` - removes all malformed routes from a specified neighbour
+
+`neighbor _ip address_` - `clear bgp neighbor 12.12.12.2` - resets a specified neighbour, uptime reset and routes refreshed.
+
+`soft` = reapplies any 
+
+`soft-inbound` - eg `clear bgp neighbor 12.12.12.2 soft-inbound` - Refreshes routes, but keeps uptime
+
+`soft minimum igp` - Resets outbound when igp is reset
+
 ## Send Community
 
 ## Out Delay Timer
