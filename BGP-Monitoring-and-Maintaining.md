@@ -31,6 +31,10 @@ Set a route for 44.44.44.0/24 to go to 24.24.24.4
 
 `set routing-options static route 44.44.44.0/24 next-hop 24.24.24.4` 
 
+Check that static routes exist
+
+`show route protocol static`
+
 ### Redistribution Policy
 
 This creates a policy statement to redistribute a static route, then accept the route to be redistributed
